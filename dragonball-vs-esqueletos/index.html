@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dragon Ball vs Esqueletos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1><img id="logo" src="logo.png" alt="Dragon Ball Z"><span class="sub">vs Esqueletos</span></h1>
+<div id="hud">
+  <span class="stat"><span class="dbz" data-h="26">Ki</span><b id="ki">0</b></span>
+  <button class="card" data-t="goku">
+    <span class="face"></span>
+    <span><b class="dbz" data-h="24">Goku</b> <small>(1)</small><br><small>Kamehameha · Ki necesario: <span class="cost"></span></small></span>
+  </button>
+  <button class="card" data-t="vegeta">
+    <span class="face"></span>
+    <span><b class="dbz" data-h="24">Vegeta</b> <small>(2)</small><br><small>Golpe cercano · Ki necesario: <span class="cost"></span></small></span>
+  </button>
+  <span class="stat">💀 <b id="kills">0</b></span>
+</div>
+<canvas id="game" width="900" height="500"></canvas>
+<p id="help">Recoge esferas de ki que caen para juntar energía. Elige un personaje y toca una casilla para ponerlo. Detén a los esqueletos</p>
+<script src="script.js"></script>
+</body>
+</html>
